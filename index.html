@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 网页翻译 - 隐私政策</title>
+<style>
+  body { max-width: 780px; margin: 40px auto; padding: 0 20px; color: #1f2328;
+         font: 15px/1.8 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; }
+  .meta { color: #6b7280; font-size: 13px; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+  <h1>AI 网页翻译 隐私政策</h1>
+  <p class="meta">生效日期：2026-12-08　开发者：AI 网页翻译　联系邮箱：858944884@qq.com</p>
+
+  <p>本政策说明 AI 网页翻译浏览器扩展（以下简称“本扩展”）会处理哪些数据、如何处理以及用户如何控制这些数据。</p>
+
+  <h2>1. 本扩展的用途</h2>
+  <p>本扩展的唯一用途是：使用用户自行配置的大语言模型 API，把当前网页上的文本翻译成用户选择的目标语言。</p>
+
+  <h2>2. 处理的数据</h2>
+  <ul>
+    <li><strong>网页文本。</strong>翻译时，当前页面中需要翻译的可见文本会被发送到用户在设置页填写的模型接口。请求由扩展后台直接发往该接口，不经过开发者服务器。</li>
+    <li><strong>模型配置与 API 密钥。</strong>接口地址、模型名、API 密钥等配置保存在本机浏览器的 <code>chrome.storage.local</code> 中，仅用于调用用户自己选择的接口。开发者不会收到这些信息。</li>
+    <li><strong>翻译偏好。</strong>目标语言、显示方式、自动翻译站点、批次大小、并发数等设置保存在本机。</li>
+    <li><strong>用量统计。</strong>请求次数、输入/输出 tokens、字符数、翻译耗时等统计保存在本机，用于在弹窗和设置页展示。可在设置页清零。</li>
+  </ul>
+
+  <h2>3. 不收集的数据</h2>
+  <p>本扩展不收集浏览历史、账号信息、位置信息、设备标识，不包含广告、分析或遥测代码，也不会把数据出售或提供给开发者控制的任何服务器。</p>
+
+  <h2>4. 数据共享</h2>
+  <p>翻译文本和必要的认证信息只会发送给用户在选择/添加模型时指定的第三方接口。该第三方服务对数据的处理受其自身隐私政策和服务条款约束。请仅使用你信任的服务商，并注意网页文本中可能包含个人信息。</p>
+
+  <h2>5. 数据保留与删除</h2>
+  <ul>
+    <li>所有配置与统计仅保存在本机浏览器中。</li>
+    <li>卸载扩展或清除扩展数据后，上述本地数据会被删除。</li>
+    <li>在设置页点击“清零统计”可删除本地的用量与耗时记录。</li>
+    <li>点击“还原原文”只恢复页面文本，不发送额外数据。</li>
+  </ul>
+
+  <h2>6. 安全</h2>
+  <p>API 密钥以明文形式保存在浏览器本地存储中，仅用于向用户配置的接口发起请求。请勿在共享电脑上保存密钥，并建议使用支持 HTTPS 的接口地址。</p>
+
+  <h2>7. 儿童</h2>
+  <p>本扩展不面向儿童，也不会主动收集儿童的个人信息。</p>
+
+  <h2>8. 政策变更</h2>
+  <p>如果本政策发生变更，会在本页面更新生效日期和内容。继续使用本扩展即表示接受更新后的政策。</p>
+
+  <h2>9. 联系方式</h2>
+  <p>如有隐私相关问题，请联系：858944884@qq.com</p>
+</body>
+</html>
